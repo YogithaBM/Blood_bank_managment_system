@@ -1,0 +1,10 @@
+{
+  "description": "Manage blood donors, inventory, and hospital requests in one clear dashboard, helping blood bank staff track supplies and coordinate timely donations.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
